@@ -2,11 +2,11 @@ from typing import Dict, List, Callable
 
 MILON: Dict[str, str] = {}
 
-COMMANDS_STRING = ("commands:\n"
-                   "1. search fo a word\n"
-                   "2. add a word\n"
-                   "3. delete a word\n"
-                   "4. exit")
+COMMANDS_STRING = "commands:\n"\
+                  "1. search fo a word\n"\
+                  "2. add a word\n"\
+                  "3. delete a word\n"\
+                  "4. exit"
 
 
 def get_prompt() -> int:
@@ -48,8 +48,8 @@ def main() -> None:
         add_word,
         delete_word
     ]
-
-    while True:
+    loop = True
+    while loop:
         command_number = get_prompt()
         if command_number == 4:
             print("exiting the program")
