@@ -53,7 +53,7 @@ def main() -> None:
         command_number = get_prompt()
         if command_number == 4:
             print("exiting the program")
-            break
+            loop = False
         elif 1 <= command_number <= 3:
             result = command_functions[command_number - 1]()
             if result is not None:
